@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Stefaan Beernaert! 🐼  
+### ⚙️ Full Stack Developer | Belgium  
 
-<!--
-**StefaanB3/StefaanB3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<kbd>H</kbd><kbd>E</kbd><kbd>L</kbd><kbd>L</kbd><kbd>O</kbd>  
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack  
+🚀 **Professional Work**  
+🔹 Business Central | AL Code  
+🔹 Microsoft Dynamics 365  
+🔹 Visual Studio Code  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Personal Projects**  
+🔹 Laravel | PHP | Filament  
+🔹 Tailwind CSS | Livewire  
+🔹 MySQL  
+
+## 📌 About Me  
+- 🌱 **Always learning** – improving every day.  
+- 🖥️ **Tools of choice** – VS Code for Business Central, PHPStorm for Laravel.  
+- ⚡ **Philosophy** – *Make it work, make it right, make it fast.*  
+
+💡 Let's connect and build something great! 🚀  
